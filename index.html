@@ -3,17 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Jogee | Portfolio</title>
+  <title>Muhammad Jogee | IT Management & Web Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- Welcome Animation Overlay -->
+  <div id="welcome-screen" class="welcome-overlay">
+    <div class="welcome-content">
+      <div class="welcome-badge">MJ</div>
+      <h2>Muhammad Jogee</h2>
+      <p>IT Management & Web Portfolio</p>
+      <div class="loading-bar">
+        <div class="loading-fill"></div>
+      </div>
+      <span class="skip-hint">Click anywhere to enter</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
   <header>
     <nav class="navbar">
-      <div class="logo">Muhammad Jogee</div>
+      <div class="nav-header">
+        <div class="logo">Muhammad Jogee</div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">🌙 Dark</button>
+      </div>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -21,58 +39,143 @@
   </header>
 
   <main>
+    <!-- Hero Section -->
     <section id="about" class="hero">
+      <span class="eyebrow">Portfolio & Digital CV</span>
       <h1>Hi, I'm Muhammad Jogee</h1>
       <p class="subtitle">BCom IT Management Student & Aspiring Web Developer</p>
       <p class="bio">
-        I enjoy solving technical problems, configuring networks and servers, 
-        and building clean, responsive websites from scratch.
+        I bridge business operations and technical execution—building responsive websites, 
+        configuring networked systems, and solving practical IT infrastructure challenges.
       </p>
-      <a href="#projects" class="btn">View My Work</a>
+      <p class="spoken-langs"><strong>Spoken Languages:</strong> English (Fluent)</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="https://github.com/Mjogee" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhammad-jogee-7a085044a" target="_blank" class="btn btn-outline">LinkedIn</a>
+      </div>
     </section>
 
+    <!-- Technical Skills -->
     <section id="skills" class="section">
       <h2>Technical Skills</h2>
       <div class="grid">
         <div class="card">
-          <h3>Web Development</h3>
-          <p>HTML5, CSS3, Responsive Web Design, Git & GitHub Pages</p>
+          <h3>Programming & Markup Languages</h3>
+          <p>Writing structured, responsive front-end code and clean configuration files.</p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">YAML</span>
+          </div>
         </div>
         <div class="card">
-          <h3>IT & Networking</h3>
-          <p>Operating Systems Support, Cybersecurity Fundamentals, Server & Router Configuration</p>
+          <h3>IT Support & Networking</h3>
+          <p>Troubleshooting operating systems, securing endpoints, and configuring home/lab networks.</p>
+          <div class="tags">
+            <span class="tag">OS Support</span>
+            <span class="tag">Cybersecurity</span>
+            <span class="tag">Port Forwarding & DNS</span>
+            <span class="tag">Firewall Rules</span>
+          </div>
         </div>
         <div class="card">
-          <h3>Business & Systems</h3>
-          <p>Systems Analysis & Design, Software Engineering Principles, Project Documentation</p>
+          <h3>Tools & Systems Analysis</h3>
+          <p>Version control, static cloud hosting, and aligning systems design with business goals.</p>
+          <div class="tags">
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Systems Analysis</span>
+            <span class="tag">Software Engineering</span>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Education & Certifications -->
+    <section id="certifications" class="section">
+      <h2>Education & Certifications</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="issuer">MANCOSA</span>
+          <h3>BCom in Information Technology Management</h3>
+          <p>Undergraduate degree covering Software Engineering Practice, Systems Analysis and Design, and IT Management.</p>
+        </div>
+        <div class="card">
+          <span class="issuer">Cisco Networking Academy</span>
+          <h3>IT & Cybersecurity Credentials</h3>
+          <ul class="cert-list">
+            <li>Operating Systems Support</li>
+            <li>IT Customer Support Basics</li>
+            <li>Cybersecurity Fundamentals</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="issuer">HP Foundation (HP LIFE)</span>
+          <h3>Business & Emerging Tech</h3>
+          <ul class="cert-list">
+            <li>AI for Beginners</li>
+            <li>Sales Forecasting</li>
+            <li>Finding Funding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
     <section id="projects" class="section">
       <h2>Projects</h2>
       <div class="grid">
         <div class="card">
           <h3>Personal Portfolio Website</h3>
-          <p>Designed, coded, and deployed a responsive portfolio website from scratch using semantic HTML5, CSS3, and GitHub Pages.</p>
+          <p>Designed, coded, and deployed a responsive portfolio website from scratch using semantic HTML5, CSS3 custom properties, JavaScript (dark mode, animations & form handling), and GitHub Pages.</p>
+          <a href="https://github.com/Mjogee/mjogee.github.io" target="_blank" class="card-link">View Source Code &rarr;</a>
         </div>
         <div class="card">
           <h3>Self-Hosted Cross-Platform Game Server</h3>
-          <p>Configured port forwarding, firewall rules, Dynamic DNS, and YAML configuration files on a home fibre network for multi-platform access.</p>
+          <p>Configured router port forwarding (UDP), firewall rules, Dynamic DNS, and YAML configuration files on a home fibre connection to support cross-platform console and PC play.</p>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
+    <!-- Contact Section with Working Form -->
+    <section id="contact" class="section">
       <h2>Get In Touch</h2>
-      <p>Email: <a href="mailto:mhjogee@gmail.com">mhjogee@gmail.com</a></p>
-      <p>GitHub: <a href="https://github.com/Mjogee" target="_blank">github.com/Mjogee</a></p>
+      <div class="contact-box contact-grid">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <p>Available for IT internships, junior technical support, and web projects. Send a direct message using the form or connect via the links below.</p>
+<div class="contact-links">
+            <p><strong>Email:</strong> <a href="mailto:mhjogee@gmail.com">mhjogee@gmail.com</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/muhammad-jogee" target="_blank">linkedin.com/in/muhammad-jogee</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/Mjogee" target="_blank">github.com/Mjogee</a></p>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/moewvzqe" method="POST">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Hi Muhammad, I'd like to connect regarding..." required></textarea>
+          </div>
+          <button type="submit" id="submit-btn" class="btn">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Muhammad Jogee. Built with HTML & CSS.</p>
+    <p>&copy; 2026 Muhammad Jogee. Built from scratch with HTML5, CSS3 & JavaScript.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
